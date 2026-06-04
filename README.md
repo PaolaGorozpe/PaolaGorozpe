@@ -33,7 +33,7 @@ Física por la Universidad Nacional Autónoma de México (UNAM) especializada en
 
 ### 📫 Conectemos
 
-*   💼 **LinkedIn:** [www.linkedin.com/in/paola-gorozpe-1959a4203] *(¡Altamente recomendado agregarlo!)*
+*   💼 **LinkedIn:** [www.linkedin.com/in/paola-gorozpe-1959a4203] 
 *   📧 **Correo Electrónico:** [paolagorozpe05@gmail.com](mailto:paolagorozpe05@gmail.com)
 *   🌐 **Portafolio / GitHub:** [github.com/paolagorozpe](https://github.com/paolagorozpe)
 

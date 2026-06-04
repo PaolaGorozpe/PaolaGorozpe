@@ -26,8 +26,8 @@ Física por la Universidad Nacional Autónoma de México (UNAM) especializada en
 **Análisis de Redes Complejas en Mercados Financieros (Tesis de Licenciatura - UNAM)**
 *   **Desafío:** Procesar, limpiar y estructurar más de 20 años de información histórica del índice S&P 500 de manera eficiente. Asi como elegir las metricas adecuadas para caracterizar el
   comportamiento estructural del mercado. 
-*   **Solución:** Desarrollé flujos automatizados en R y Python para evaluar matrices de correlación y métricas estadísticas y consulte estudios recientes con enfoques similares para selccionar
-  los mas adecuados para mi objetivo.
+*   **Solución:** Desarrollé flujos automatizados en R y Python para evaluar matrices de correlación y métricas estadísticas y consulte estudios recientes con enfoques similares para seleccionar
+  los más adecuados para mi objetivo.
 *   **Impacto:** Apliqué técnicas de teoría de redes complejas para identificar patrones estructurales y la formación de comunidades macroeconómicas latentes en el mercado de valores.
 
 
